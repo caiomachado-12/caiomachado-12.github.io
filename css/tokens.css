@@ -1,0 +1,54 @@
+:root {
+  /* Palette */
+  --color-bg-dark:       #111111;
+  --color-bg-mid:        #1a1a1a;
+  --color-bg-light:      #f0ede8;
+  --color-accent:        #d4ff00;
+  --color-text-dark:     #f0ede8;
+  --color-text-light:    #111111;
+  --color-text-muted:    #888888;
+  --color-pill-bg:       #252525;
+  --color-pill-border:   #333333;
+  --color-pill-active-bg:  var(--color-accent);
+  --color-pill-active-text: #111111;
+  --color-card-bg:       #1e1e1e;
+  --color-lightbox-bg:   rgba(0, 0, 0, 0.92);
+  --color-skill-track:   #2a2a2a;
+  --color-skill-fill:    var(--color-accent);
+
+  /* Typography */
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+
+  --size-hero-name:   clamp(3.5rem, 10vw, 8.5rem);
+  --size-subtitle:    clamp(1rem, 2.5vw, 1.5rem);
+  --size-section-h2:  clamp(2rem, 5vw, 4rem);
+  --size-body:        1rem;
+  --size-small:       0.875rem;
+
+  --weight-display:   800;
+  --weight-bold:      700;
+  --weight-normal:    400;
+
+  /* Spacing */
+  --section-padding-v:  clamp(4rem, 8vw, 7rem);
+  --section-padding-h:  clamp(1.25rem, 5vw, 4rem);
+  --gap-grid:           clamp(0.625rem, 1.5vw, 1rem);
+  --gap-pills:          0.5rem;
+
+  /* Shape */
+  --radius-card:  0.875rem;
+  --radius-pill:  999px;
+  --radius-skill: 999px;
+
+  /* Transitions */
+  --transition-base:  220ms ease;
+  --transition-slow:  400ms ease;
+
+  /* Placeholder category hues */
+  --hue-social:    #2a4d5e;
+  --hue-email:     #5e4a2a;
+  --hue-estatica:  #3d2a5e;
+  --hue-motion:    #3a5e2a;
+  --hue-3d:        #5e2a2a;
+}

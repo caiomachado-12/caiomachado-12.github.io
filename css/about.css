@@ -1,0 +1,126 @@
+#about {
+  background-color: var(--color-bg-dark);
+  border-top: 1px solid #1e1e1e;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: clamp(3rem, 6vw, 7rem);
+  align-items: center;
+}
+
+/* Photo column */
+.about-photo-col {
+  flex-shrink: 0;
+}
+
+.about-photo-wrap {
+  width: clamp(200px, 22vw, 300px);
+  aspect-ratio: 3/4;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background-color: #1e1e1e;
+}
+
+.about-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* Content column */
+.about-heading {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+
+.about-bio {
+  font-size: clamp(0.9375rem, 1.2vw, 1.0625rem);
+  color: var(--color-text-muted);
+  line-height: 1.75;
+  max-width: 55ch;
+}
+
+/* Contact icons in about (smaller variant) */
+.about-contacts {
+  margin-top: 2rem;
+}
+
+/* CTA button */
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  background-color: var(--color-accent);
+  color: #111;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  padding: 0.875rem 2rem;
+  border-radius: var(--radius-pill);
+  margin-top: 2rem;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+  text-decoration: none;
+}
+
+.cta-button:hover,
+.cta-button:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(212, 255, 0, 0.25);
+  outline: none;
+}
+
+.cta-button svg {
+  flex-shrink: 0;
+}
+
+/* Contact link styles (shared with hero.css) */
+.contact-icons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--color-pill-bg);
+  border: 1px solid var(--color-pill-border);
+  transition: background-color var(--transition-base), transform var(--transition-base);
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  background-color: var(--color-accent);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.contact-link:hover img,
+.contact-link:focus-visible img {
+  filter: invert(1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-photo-wrap {
+    width: 100%;
+    aspect-ratio: 4/3;
+    max-height: 360px;
+  }
+}

@@ -1,0 +1,91 @@
+#hero {
+  background-color: #0a0a0a;
+  color: var(--color-text-dark);
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glow sutil no centro */
+#hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 55%, rgba(212, 255, 0, 0.055) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  padding-block: clamp(5rem, 10vh, 8rem);
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--size-small);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: clamp(1.5rem, 3vh, 2.5rem);
+}
+
+.hero-headline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.hero-pre {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  letter-spacing: -0.01em;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 9vw, 11rem);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+  position: relative;
+  display: inline-block;
+}
+
+.hero-badge {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: clamp(0.7rem, 1.2vw, 1rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  background-color: var(--color-accent);
+  color: #111;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-pill);
+  vertical-align: super;
+  margin-left: 0.3em;
+  position: relative;
+  top: 0.15em;
+}
+
+.hero-name-credit {
+  font-family: var(--font-display);
+  font-size: clamp(0.875rem, 1.5vw, 1.125rem);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: clamp(2rem, 5vh, 4rem);
+  text-align: right;
+}
+
+@media (max-width: 640px) {
+  .hero-name-credit { text-align: left; }
+}
